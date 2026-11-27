@@ -71,17 +71,17 @@ def main() -> None:
     ciphertext = encrypt(plaintext, key)
     recovered = decrypt(ciphertext, key)
 
-    print("GOST 28147-89, Test parameter set")
-    print(f"Key:                 {key.hex()}")
-    print(f"Plaintext:           {plaintext.hex()}")
-    print(f"Expected ciphertext: {expected.hex()}")
-    print(f"Computed ciphertext: {ciphertext.hex()}")
-    print(f"Recovered plaintext: {recovered.hex()}")
-    print(f"Encryption matches:  {ciphertext == expected}")
-    print(f"Decryption matches:  {recovered == plaintext}")
+    print("ГОСТ 28147-89, тестовый набор параметров")
+    print(f"Ключ:                    {key.hex()}")
+    print(f"Открытый текст:          {plaintext.hex()}")
+    print(f"Ожидаемый шифротекст:    {expected.hex()}")
+    print(f"Полученный шифротекст:   {ciphertext.hex()}")
+    print(f"Расшифрованный текст:    {recovered.hex()}")
+    print(f"Шифрование совпало:      {ciphertext == expected}")
+    print(f"Расшифрование совпало:   {recovered == plaintext}")
     # Тест успешен только при совпадении контрольного вектора и исходного блока.
     if ciphertext != expected or recovered != plaintext:
-        raise SystemExit("Known-answer test FAILED")
+        raise SystemExit("Проверка контрольного вектора НЕ ПРОЙДЕНА")
 
 
 if __name__ == "__main__":
