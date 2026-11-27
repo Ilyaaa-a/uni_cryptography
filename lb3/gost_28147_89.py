@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Учебная реализация ГОСТ 28147-89 для одного блока и тестирование."""
 
 # Таблица замен S-блоков  id-Gost28147-89-CryptoPro-B-ParamSet https://ru.wikipedia.org/wiki/%D0%93%D0%9E%D0%A1%D0%A2_28147-89
