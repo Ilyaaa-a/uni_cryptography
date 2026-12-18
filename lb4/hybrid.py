@@ -5,9 +5,9 @@
   * Симметричная часть — AES-256-GCM из библиотеки cryptography.
 
 Команды:
-  python3 hybrid.py genkeys  --dir keys
-  python3 hybrid.py encrypt  --pub keys/public_key.json  --in document.pdf --out package.zip
-  python3 hybrid.py decrypt  --priv keys/private_key.json --in package.zip --out-dir restored
+  py lb4/hybrid.py genkeys  --dir keys
+  py lb4/hybrid.py encrypt  --pub keys/public_key.json  --in document.pdf --out package.zip
+  py lb4/hybrid.py decrypt  --priv keys/private_key.json --in package.zip --out-dir restored
 """
 
 import argparse
